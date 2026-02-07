@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  scroll-behavior: smooth;
+}
+.skills{
+  color: white;
+  font-size: 2rem;
+  font-stretch:wider;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: bold;
+  font-style: oblique;
+  align-items: center;
+  justify-content: center;
+  /* display: flex; */
+}
+ .row1{
+  font-stretch: wider;
+
+}
+.logo img{
+  transition: transform 0.2s;
+}
+.logo:hover{
+  transform: scale(1.1);
+}
+ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+}
+
+li.logo {
+  margin-right: 15px; /* Adds space between the logos */
+}
+
+li.logo img {
+   width:5vw; /*Adjust the logo sizes as needed */
+  height: auto;
+}
